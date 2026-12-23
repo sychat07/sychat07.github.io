@@ -23,19 +23,49 @@ body{background:radial-gradient(circle at 50% 0,#3a150d,#000 420px) #000 no-repe
 .card{display:flex;gap:14px;align-items:center}.card b{flex:none;width:36px;height:36px;line-height:36px;border-radius:50%;background:#ff5a36;color:#000;text-align:center}
 .phone{width:220px;margin:40px auto 0;border:6px solid #222;border-radius:34px;padding:18px 12px;background:#000;font-size:.85rem}
 .phone i{display:block;width:max-content;font-style:normal;padding:8px 12px;border-radius:16px;background:#1c1c1c;margin-top:8px}.phone i.me{margin-left:auto;background:#ff5a36;color:#000}
+.banner{display:block;width:100%;max-width:960px;height:clamp(150px,34vw,300px);object-fit:cover;margin:auto;border-radius:0 0 28px 28px}
+.avatar{width:112px;height:112px;border-radius:50%;border:5px solid #000;margin-top:-56px;object-fit:cover}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:20px}
+.grid .card{display:block;margin:0}.grid p{margin:4px 0 0;font-size:.9rem}
+.phone{width:min(280px,100%);text-align:left}.phone strong{display:block;border-bottom:1px solid #222;padding-bottom:8px}
+.phone i,.phone div{opacity:0;animation:pop .5s forwards}
+.phone div{border:1px solid #ff5a36;border-radius:16px;padding:10px;margin-top:10px;text-align:center}
+.phone div span{display:inline-block;margin:6px 4px 0;padding:4px 12px;border-radius:99px;background:#ff5a36;color:#000}
+.phone div span+span{background:#2a2a2a;color:#fff}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 </style></head><body>
 <header><a class="logo" href="#">Sychat<b>.</b></a><a class="btn" href="#telecharger">L’appli</a></header>
+<img class="banner" src="skyrez-banner.gif" alt="Bannière de Skyrez">
+<img class="avatar" src="skyrez-avatar.gif" alt="Photo de profil de Skyrez">
+<h2>Skyrez</h2><p style="margin:0">Créateur de Sychat</p>
 <section><h1>Tes messages,<br><span>ton pseudo.</span></h1>
 <p>Sychat est une messagerie Android en cours de création par Skyrez. Pas besoin de numéro de téléphone.</p>
 <div class="buttons"><a class="btn main" href="#telecharger">↓ Télécharger</a><a class="btn" href="#guide">Comment ça marche</a></div>
-<div class="phone"><i>Salut !</i><i class="me">Tu as Sychat ?</i><i>Oui, c’est installé 🔥</i></div></section>
+<div class="phone"><strong>Sychat · Skyrez</strong>
+<div style="animation-delay:.3s">Demande de message<br>« Salut, c’est Skyrez ! »<br><span>Accepter</span><span>Refuser</span></div>
+<i style="animation-delay:1.3s">Salut, c’est Skyrez !</i><i class="me" style="animation-delay:2.2s">Accepté ✅ Elle est clean ton appli</i>
+<i style="animation-delay:3.2s">Merci, verrouille-la avec ton empreinte 🔒</i></div>
+</section>
+<section><h2>La bio</h2>
+<p>Moi c’est Skyrez, élève en STI2D, passionné de développement et de cybersécurité. J’apprends en construisant : Sychat est mon projet de messagerie, simple, avec un pseudo et un ID au lieu d’un numéro de téléphone.</p>
+<div class="grid">
+<div class="card"><h3>💬 Chat</h3><p>Ajout par ID et liste de contacts.</p></div>
+<div class="card"><h3>✉️ Demandes</h3><p>Accepte ou refuse les inconnus.</p></div>
+<div class="card"><h3>🔒 Verrou</h3><p>Code PIN ou empreinte.</p></div>
+<div class="card"><h3>👤 Profil</h3><p>Change ton pseudo, copie ton ID.</p></div>
+</div></section>
 <section id="telecharger"><h2>Télécharger</h2>
 <p>Version de test : les messages ne sont pas encore chiffrés de bout en bout. Ouvre le fichier téléchargé et autorise l’installation.</p>
 <div class="buttons"><a class="btn main" href="https://github.com/sychat07/sychat-android/releases/latest/download/sychat.apk">↓ Installer pour Android</a></div></section>
-<section id="guide"><h2>Ce qui est prévu</h2>
+<section id="guide"><h2>Comment ça marche</h2>
 <div class="card"><b>1</b>Crée ton compte avec un pseudo, un e-mail et un mot de passe.</div>
 <div class="card"><b>2</b>Ajoute un ami avec son ID Sychat.</div>
-<div class="card"><b>3</b>Discutez, puis créez des groupes privés ou publics.</div>
+<div class="card"><b>3</b>Il accepte ta demande de message, et vous discutez.</div>
 <div class="card"><b>4</b>Verrouille l’appli avec un PIN ou ton empreinte.</div></section>
-<nav><a href="#">Accueil</a><a href="#telecharger">Télécharger</a><a href="#guide">Guide</a></nav>
+<section id="code"><h2>Code source</h2><p>Sychat est public : lis le code de l’appli et du site.</p>
+<div class="buttons"><a class="btn" href="https://github.com/sychat07/sychat-android">Code de l’appli</a>
+<a class="btn" href="https://github.com/sychat07/sychat07.github.io">Code du site</a>
+<a class="btn" href="https://github.com/sychat07/sychat-android/archive/refs/heads/main.zip">↓ Code de l’appli (.zip)</a>
+<a class="btn" href="https://skyrez07.github.io">Mon portfolio</a></div></section>
+<nav><a href="#">Accueil</a><a href="#telecharger">Télécharger</a><a href="#guide">Guide</a><a href="#code">Code</a></nav>
 </body></html>
