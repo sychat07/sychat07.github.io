@@ -1,37 +1,40 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sychat — Messagerie par Skyrez</title><meta name="robots" content="noai, noimageai">
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>skyrez/sychat</title><meta name="robots" content="noai, noimageai">
 <style>
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{background:radial-gradient(circle at 20% 0,#2a1760,transparent 460px),radial-gradient(circle at 90% 20%,#0d2b66,transparent 420px),#07070b;color:#f4f4fa;font:17px/1.6 system-ui,sans-serif}
-main{max-width:980px;margin:auto;padding:20px}a{color:inherit;text-decoration:none}
-header{display:flex;justify-content:space-between;align-items:center}.logo{font-size:1.5rem;font-weight:800}
-.btn{display:inline-block;padding:13px 24px;border-radius:99px;border:1px solid #ffffff30;font-weight:600}
-.go{border:0;background:linear-gradient(135deg,#8b5cf6,#3b82f6)}
-.hero{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center;padding:56px 0}
-h1{font-size:clamp(2.8rem,9vw,4.6rem);line-height:1.05;letter-spacing:-.04em;margin-bottom:18px}
-h1 span{background:linear-gradient(135deg,#c4a8ff,#60a5fa);-webkit-background-clip:text;background-clip:text;color:transparent}
-h2{font-size:1.8rem;margin:40px 0 16px}p{color:#b4b4c4}.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.phone{width:min(300px,100%);margin:auto;background:#0b0b11;border:8px solid #1d1d27;border-radius:40px;padding:18px 14px;box-shadow:0 30px 80px #8b5cf640}
-.phone b{display:block;padding-bottom:10px;border-bottom:1px solid #222}
-.phone i{display:block;width:max-content;max-width:100%;font-style:normal;font-size:.9rem;background:#1b1b25;padding:8px 13px;border-radius:18px;margin-top:10px;animation:in .6s both}
-.phone i.me{margin-left:auto;background:linear-gradient(135deg,#8b5cf6,#3b82f6)}
-@keyframes in{from{opacity:0;transform:translateY(10px)}}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.card{background:#ffffff0a;border:1px solid #ffffff17;border-radius:22px;padding:20px}
-.me-card{overflow:hidden;padding:0}.me-card>img{display:block;width:100%;height:190px;object-fit:cover}
-.me-card div{padding:0 22px 22px}.me-card div img{width:92px;height:92px;border-radius:50%;border:5px solid #0f0f16;margin-top:-46px}
-footer{text-align:center;padding:40px 0;color:#777}
+*{box-sizing:border-box;margin:0}
+body{background:#0d1117;color:#c9d1d9;font:15px/1.7 ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace}
+main{max-width:760px;margin:auto;padding:24px 18px}a{color:#58a6ff}
+header{display:flex;gap:12px;align-items:center;border-bottom:1px solid #30363d;padding-bottom:14px}
+header img{width:40px;height:40px;border-radius:50%}header b{color:#f0f6fc}
+h1{color:#f0f6fc;font-size:1.7rem;margin:28px 0 8px}
+h2{color:#f0f6fc;font-size:1rem;margin:36px 0 10px;border-bottom:1px solid #30363d;padding-bottom:6px}h2:before{content:"## ";color:#6e7681}
+pre{background:#161b22;border:1px solid #30363d;border-radius:6px;padding:14px;overflow-x:auto;font:inherit;font-size:13px}
+ul{list-style:none;padding:0}li:before{content:"- ";color:#6e7681}
+.btn{display:inline-block;margin:14px 8px 0 0;padding:7px 14px;border:1px solid #30363d;border-radius:6px;background:#21262d;color:#c9d1d9;text-decoration:none}
+.go{background:#238636;border-color:#2ea043;color:#fff}
+.banner{width:100%;border:1px solid #30363d;border-radius:6px;margin-top:10px}
+.dim{color:#8b949e}
 </style></head><body><main>
-<header><a class="logo" href="#">💬 Sychat</a><a class="btn go" href="#download">Installer</a></header>
-<section class="hero"><div><h1>Parle avec tes potes.<br><span>Juste un pseudo.</span></h1><p>Pas de numéro de téléphone : partage ton ID Sychat et discutez.</p>
-<div class="row"><a class="btn go" href="#download">↓ Android</a><a class="btn" href="#code">Code source</a></div></div>
-<div class="phone"><b>🟣 Skyrez</b><i>Yo, t’as installé Sychat ?</i><i class="me" style="animation-delay:.8s">Oui, à l’instant 👀</i><i style="animation-delay:1.6s">Glisse pour changer d’écran</i><i class="me" style="animation-delay:2.4s">Propre 🔥</i></div></section>
-<h2>Dans l’appli</h2><div class="grid">
-<div class="card">👆 <h3>Glisse</h3><p>Passe d’un écran à l’autre du doigt.</p></div>
-<div class="card">✉️ <h3>Demandes</h3><p>Accepte, refuse, bloque ou signale.</p></div>
-<div class="card">🔔 <h3>Notifications</h3><p>Sois prévenu des nouveaux messages.</p></div>
-<div class="card">🔒 <h3>Verrou</h3><p>Code PIN ou empreinte.</p></div></div>
-<h2>Le créateur</h2><div class="card me-card"><img src="skyrez-banner.gif" alt="Bannière de Skyrez"><div><img src="skyrez-avatar.gif" alt="Photo de Skyrez"><h3>Skyrez</h3><p>Élève en STI2D, passionné de développement et de cybersécurité. Sychat est mon projet : j’apprends en le construisant.</p><div class="row" style="padding:0"><a class="btn" href="https://skyrez07.github.io">Mon portfolio</a></div></div></div>
-<h2 id="download">Installer</h2><div class="card"><p>Version de test. Les messages ne sont pas encore chiffrés de bout en bout. Android te demandera d’autoriser l’installation.</p><div class="row"><a class="btn go" href="https://github.com/sychat07/sychat-android/releases/latest/download/sychat.apk">↓ Télécharger l’APK</a></div></div>
-<h2 id="code">Code source</h2><div class="row"><a class="btn" href="https://github.com/sychat07/sychat-android">Appli</a><a class="btn" href="https://github.com/sychat07/sychat07.github.io">Site</a></div>
-<footer>© 2026 Skyrez</footer></main></body></html>
+<header><img src="skyrez-avatar.gif" alt=""><div><a href="https://skyrez07.github.io">skyrez</a> / <b>sychat</b></div></header>
+<h1>sychat</h1>
+<p>Une messagerie Android sans numéro de téléphone : un pseudo, un ID, et c’est tout. Je la code pour apprendre.</p>
+<a class="btn go" href="https://github.com/sychat07/sychat-android/releases/latest/download/sychat.apk">télécharger sychat.apk</a><a class="btn" href="https://github.com/sychat07/sychat-android">code source</a>
+<h2>fonctions</h2><ul>
+<li>comptes par e-mail, contacts par ID</li><li>demandes de message : accepter ou refuser</li><li>bloquer, signaler, effacer une conversation</li><li>verrou par code PIN ou empreinte</li><li>notifications (environ toutes les 15 min)</li><li>mise à jour proposée dans l’appli</li></ul>
+<h2>stack</h2>
+<pre>app      Java, API Android (sans framework)
+backend  Supabase (Postgres + Row Level Security)
+build    GitHub Actions -> APK signé
+site     un seul fichier HTML</pre>
+<h2>limites connues</h2>
+<p>Les messages <b>ne sont pas chiffrés de bout en bout</b>. N’envoie rien de sensible. Pas encore de groupes ni de photos de profil.</p>
+<h2>installer</h2>
+<pre>1. télécharger sychat.apk
+2. l’ouvrir et autoriser l’installation
+3. créer un compte, confirmer l’e-mail
+4. partager ton ID</pre>
+<h2>auteur</h2>
+<p>Skyrez, élève en STI2D. Développement et cybersécurité.</p>
+<img class="banner" src="skyrez-banner.gif" alt="Bannière de Skyrez">
+<p class="dim">© 2026 skyrez · <a href="https://github.com/sychat07/sychat07.github.io">source du site</a></p>
+</main></body></html>
